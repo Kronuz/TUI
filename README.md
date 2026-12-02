@@ -20,8 +20,8 @@ With [DOSBox Staging](https://www.dosbox-staging.org), from a project folder: `d
 
 ## Read more
 
-[Text User Interface](https://kronuz.github.io/projects/early-work/tui/) on my blog.
+[Text User Interface](https://kronuz.com/projects/early-work/tui/) on my blog.
 
-Part of my [early work](https://kronuz.github.io/projects/early-work/), the projects from my first website, recovered from an old backup.
+Part of my [early work](https://kronuz.com/projects/early-work/), the projects from my first website, recovered from an old backup.
 
 Released under the MIT license, see `LICENSE`.
