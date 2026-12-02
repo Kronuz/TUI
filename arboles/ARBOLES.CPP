@@ -26,7 +26,7 @@ tipo *V;
   V->CreateMenu(MF_ENABLED,  38,"&Lista clientes","Muestra una lista de todos los clientes",2);
   V->CreateMenu(MF_ENABLED,  9,"&Salir","Sale del programa",2);
 
-  V->CreateMenu(MF_ENABLED,  13,"&Facturas","Modificacion de los datosen la caja 2",1);
+  V->CreateMenu(MF_ENABLED,  13,"&Facturas","Modificacion de los datos en la caja 2",1);
   V->CreateMenu(MF_ENABLED,  33,"&Crear factura","Agrega una factura a un cliente",2);
   V->CreateMenu(MF_ENABLED,  31,"B&orrar factura","Borra una factura por su numero",2);
   V->CreateMenu(MF_SEPARATOR,37,"       ","        ",2);
@@ -36,20 +36,20 @@ tipo *V;
   V->CreateMenu(MF_ENABLED,  61,"&Lista facturas","Lista todas las facturas",2);
   V->CreateMenu(MF_ENABLED,  32,"L&ista por cliente","Lista las facturas de un cliente",2);
 
-/*  V->CreateMenu(MF_ENABLED,  33,"Caja &3","Modificacion de los datosen la caja 3",1);
+/*  V->CreateMenu(MF_ENABLED,  33,"Caja &3","Modificacion de los datos en la caja 3",1);
   V->CreateMenu(MF_ENABLED,  34,"Nivel &1","Inserta un elemento con prioridad 1 en la caja 3",2);
   V->CreateMenu(MF_ENABLED,  35,"Nivel &2","Inserta un elemento con prioridad 2 en la caja 3",2);
   V->CreateMenu(MF_ENABLED,  36,"Nivel &3","Inserta un elemento con prioridad 3 en la caja 3",2);
   V->CreateMenu(MF_ENABLED,  62,"&Vacia","Borra todos los elementos en la caja 3",2);
 
-  V->CreateMenu(MF_ENABLED,  39,"Caja &4","Modificacion de los datosen la caja 4",1);
+  V->CreateMenu(MF_ENABLED,  39,"Caja &4","Modificacion de los datos en la caja 4",1);
   V->CreateMenu(MF_ENABLED,  41,"Nivel &2","Inserta un elemento con prioridad 2 en la caja 4",2);
   V->CreateMenu(MF_ENABLED,  42,"Nivel &3","Inserta un elemento con prioridad 3 en la caja 4",2);
   V->CreateMenu(MF_SEPARATOR,43,"       ","        ",2);
   V->CreateMenu(MF_ENABLED,  44,"&Extraer","Borra el elemento con prioridad mas alta en la caja 4",2);
   V->CreateMenu(MF_ENABLED,  63,"&Vacia","Borra todos los elementos en la caja 4",2);
 
-  V->CreateMenu(MF_ENABLED,  45,"Caja &5","Modificacion de los datosen la caja 5",1);
+  V->CreateMenu(MF_ENABLED,  45,"Caja &5","Modificacion de los datos en la caja 5",1);
   V->CreateMenu(MF_ENABLED,  46,"Nivel &1","Inserta un elemento con prioridad 1 en la caja 5",2);
   V->CreateMenu(MF_ENABLED,  47,"Nivel &2","Inserta un elemento con prioridad 2 en la caja 5",2);
   V->CreateMenu(MF_ENABLED,  48,"Nivel &3","Inserta un elemento con prioridad 3 en la caja 5",2);

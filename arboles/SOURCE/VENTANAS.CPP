@@ -3115,9 +3115,9 @@ if(ID) {
               print(45,10,"             ß         ",BLACK,LIGHTGRAY,WndActiva->Contenido);
               print(46,11,"Copyright(C) 1992-1998",BLACK,LIGHTGRAY,WndActiva->Contenido);
               print(4,13,"Zona escondida de la ventana :)",BLUE,LIGHTGRAY,WndActiva->Contenido);
-              print(4,15,"Programa de estructuras de datros en el segundo",BLUE,LIGHTGRAY,WndActiva->Contenido);
-              print(4,16,"semestre de ls carrera de Ing. en Sistemas Computacionales",BLUE,LIGHTGRAY,WndActiva->Contenido);
-              print(4,18,"Programa terminado el dia 13 de Diciciembre de 1998",RED,LIGHTGRAY,WndActiva->Contenido);
+              print(4,15,"Programa de estructuras de datos en el segundo",BLUE,LIGHTGRAY,WndActiva->Contenido);
+              print(4,16,"semestre de la carrera de Ing. en Sistemas Computacionales",BLUE,LIGHTGRAY,WndActiva->Contenido);
+              print(4,18,"Programa terminado el dia 13 de Diciembre de 1998",RED,LIGHTGRAY,WndActiva->Contenido);
               print(4,19,"German Mendez Bravo. Todos los derechos reservados (C) 1998.",RED,LIGHTGRAY,WndActiva->Contenido);
               print(4,20,"Copyright(C) 1998.",RED,LIGHTGRAY,WndActiva->Contenido);
               WndActiva->PaintWindow();
